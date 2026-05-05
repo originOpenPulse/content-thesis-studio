@@ -1,0 +1,72 @@
+# Example platform configuration for a future implementation.
+# Values are guidance for generation, not platform API settings.
+
+platforms:
+  youtube_bilibili_long_video:
+    format: long_video_script
+    target_length: 5-8 minutes
+    structure:
+      - conflict_opening
+      - source_facts
+      - judgment_chain
+      - ordinary_person_examples
+      - action_checklist
+    risk_focus:
+      - avoid_exaggerated_titles
+      - cite_sources
+
+  shorts_douyin_video_channels:
+    format: short_video_script
+    target_length: 60-90 seconds
+    structure:
+      - one_strong_judgment
+      - one_question
+      - one_action
+    risk_focus:
+      - avoid_fearmongering
+      - avoid_out_of_context_claims
+
+  toutiao_article:
+    format: article
+    target_length: 1200-1800 Chinese characters
+    structure:
+      - fact_opening
+      - short_sections
+      - ordinary_person_accounting
+      - conclusion
+    risk_focus:
+      - avoid_extreme_emotion
+      - avoid_unverified_allegations
+
+  wechat_zhihu_longform:
+    format: longform_article
+    target_length: 2500-5000 Chinese characters
+    structure:
+      - background
+      - data
+      - opposing_views
+      - long_term_judgment
+    risk_focus:
+      - clear_citations
+      - avoid_plagiarism
+
+  carousel:
+    format: social_carousel
+    target_length: 6-9 slides
+    structure:
+      - cover_claim
+      - one_point_per_slide
+      - final_checklist
+    risk_focus:
+      - avoid_absolute_advice
+
+  newsletter:
+    format: newsletter
+    target_length: 600-1200 words
+    structure:
+      - summary
+      - thesis
+      - links
+      - next_watch
+    risk_focus:
+      - source_links_required

@@ -1,0 +1,30 @@
+# Example scoring configuration for a future implementation.
+# Each dimension is scored from 1 to 5. Total score is 25.
+
+dimensions:
+  conflict:
+    weight: 1
+    description: How strong the contradiction or tension is.
+  ordinary_person_relevance:
+    weight: 1
+    description: Whether it affects money, work, housing, debt, family, retirement, education, or fallback options.
+  factual_clarity:
+    weight: 1
+    description: Whether the core facts are clear and source-backed.
+  depth:
+    weight: 1
+    description: Whether the topic supports analysis beyond a simple summary.
+  practical_value:
+    weight: 1
+    description: Whether the content can produce a useful judgment or action checklist.
+
+decision_rules:
+  auto_produce_min_score: 21
+  observe_min_score: 17
+  discard_below_score: 17
+
+quality_gates:
+  require_core_conflict: true
+  require_ordinary_person_action: true
+  require_risk_boundary: true
+  require_content_thesis_before_variants: true

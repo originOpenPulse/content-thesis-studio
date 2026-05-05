@@ -1,0 +1,47 @@
+# Example source configuration for a future implementation.
+# This file is documentation-oriented in v0.1.0.
+
+source_levels:
+  A:
+    description: Primary or official sources.
+    examples:
+      - listed_company_announcements
+      - financial_reports
+      - regulator_notices
+      - court_announcements
+      - government_policy_documents
+  B:
+    description: Mainstream media and professional publications.
+    examples:
+      - sina_finance
+      - caixin
+      - cls
+      - yicai
+      - 21cbh
+      - wallstreetcn
+  C:
+    description: Social or community leads. Must be verified by A/B sources before being treated as facts.
+    examples:
+      - weibo
+      - x
+      - telegram
+      - youtube_comments
+      - forums
+
+daily_search_keywords:
+  - layoffs
+  - salary_cut
+  - bankruptcy
+  - restructuring
+  - real_estate_policy
+  - debt_risk
+  - financial_report_revision
+  - unemployment
+  - pension
+  - medical_cost
+
+verification_rules:
+  require_source_link: true
+  require_second_source_for_social_leads: true
+  mark_uncertainty_in_output: true
+  separate_fact_inference_opinion: true
